@@ -1,0 +1,25 @@
+# requirements.txt
+# Dashboard Analisis Komparatif BERT, LSTM & GRU
+# Klasifikasi Phishing & Social Engineering – Bahasa Indonesia
+
+# Web framework
+streamlit>=1.30.0
+
+# Data manipulation
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Visualisasi
+plotly>=5.18.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# NLP
+nltk>=3.8.1
+
+# Deep Learning (opsional – diperlukan jika model .pt diload)
+torch>=2.0.0
+transformers>=4.35.0
+
+# Utilitas bawaan Python (tidak perlu install)
+# os, re, warnings, pickle
